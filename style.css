@@ -1,0 +1,74 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Fixed navbar */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1e3a8a;  /* blue */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  transition: background 0.3s, padding 0.3s;
+  z-index: 1000;
+}
+
+/* When scrolled */
+nav.scrolled {
+  background: #0f172a;  /* darker blue */
+  padding: 10px 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Menu links */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s, background 0.2s;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+/* Hover effect */
+nav a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #facc15; /* yellow */
+}
+
+/* Active link */
+nav a.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Sections */
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3em;
+}
+
+#home { background: #dbeafe; }
+#about { background: #bfdbfe; }
+#services { background: #93c5fd; }
+#contact { background: #60a5fa; }
